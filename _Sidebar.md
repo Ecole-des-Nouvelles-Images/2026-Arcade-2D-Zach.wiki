@@ -1,4 +1,5 @@
 * ## [***Home***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki)
+   * ### [Titre](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki#%C3%A9quipe-travaillant-sur-le-projet-)
    * ### [Équipe](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki#%C3%A9quipe-travaillant-sur-le-projet-)
 
 # ———Art———— 
