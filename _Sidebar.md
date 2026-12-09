@@ -33,6 +33,6 @@
 * ## [***Gameplay UI***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI)
    * ### [Profil Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#profil-joueur)
    * ### [Compteur de Score](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#compteur-de-score)
-   * ### [Jauge d’Étourdissement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
+   * ### [Jauge d’Étourdissement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#jauge-d%C3%A9tourdissement)
 * ## [***Environnement***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
 * # ————Univers————
