@@ -6,3 +6,16 @@ Welcome to the 2026-Arcade-2D-Zach wiki!
 
 ## Game Design Document
 
+Game Concept de Zach
+
+Équipe travaillant sur le projet :
+
+Artistes :
+Zach
+Abigaël
+Killian
+
+Développeurs :
+Igor
+Rayan
+Rafael
