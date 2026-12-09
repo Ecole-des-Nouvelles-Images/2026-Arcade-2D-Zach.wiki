@@ -38,7 +38,7 @@
 * ## [***Environnement***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
    * ### [Fleur de Lotus](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement#fleur-de-lotus)
    * ### [Nénuphar](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement#n%C3%A9nuphar)
-   * ### [Eau](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#jauge-d%C3%A9tourdissement)
+   * ### [Eau](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement#eau)
 
 
 # ————Univers————
