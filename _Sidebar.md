@@ -1,6 +1,6 @@
 * ## [***Home***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki)
 * ## [***Sommaire***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Sommaire)
-* # ———Art———— 
+# ———Art———— 
 * ## [***Player Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets)
    * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Déplacement)
    * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Saut)
@@ -21,7 +21,7 @@
    * ### [Nénuphar](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#nénuphar)
    * ### [Fleur De Lotus](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#fleur-de-lotus)
 * ## [***Sound Design***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/6.-Sound-Design)
-* # ———Gameplay———
+# ———Gameplay———
 * ## [Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur)
    * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
    * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut)
@@ -36,4 +36,4 @@
    * ### [Jauge d’Étourdissement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#jauge-d%C3%A9tourdissement)
    * ### [Minuteur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#jauge-d%C3%A9tourdissement)
 * ## [***Environnement***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
-* # ————Univers————
+# ————Univers————
