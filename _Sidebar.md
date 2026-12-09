@@ -4,11 +4,6 @@
 
 # ———Art———— 
 * ## [***Player Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets)
-   * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#d%C3%A9placement)
-   * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut)
-   * ### [Saut Mural](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut-mural)
-   * ### [Langue](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#langue)
-
 * ## [***Mob Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/3.-Mob-Assets)
 * ## [***UI Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets)
 * ## [***Environmental Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets)
