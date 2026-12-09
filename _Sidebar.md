@@ -13,7 +13,7 @@
    * ### [Profil Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#profil-joueur)
    * ### [Score Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#score-joueur)
    * ### [Jauge d'Étourdissement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#jauge-de-stun)
-   * ### [Timer](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#timer)
+   * ### [Minuteur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#timer)
 * ## [***Environmental Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets)
    * ### [Herbe](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#herbe)
    * ### [Terre](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#terre)
