@@ -11,11 +11,17 @@ Game Concept de Zach
 Équipe travaillant sur le projet :
 
 Artistes :
+
 Zach
+
 Abigaël
+
 Killian
 
 Développeurs :
+
 Igor
+
 Rayan
+
 Rafael
