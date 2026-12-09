@@ -21,6 +21,6 @@
    * ### [Nénuphar](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#nénuphar)
    * ### [Fleur De Lotus](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#fleur-de-lotus)
 * ## [***Sound Design***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/6.-Sound-Design)
-* # ————Gameplay————
+* # ———Gameplay———
 * ## [***Gameplay UI***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Gameplay-UI)
 * # ————Univers————
