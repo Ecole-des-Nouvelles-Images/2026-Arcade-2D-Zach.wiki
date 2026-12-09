@@ -28,7 +28,7 @@
    * ### [Saut Mural](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut-mural)
    * ### [Langue](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#langue)
 * ## [Mobs](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs)
-   * ### [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche
+   * ### [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche)
    * ### [Moustique](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#moustique)
 * ## [***Gameplay UI***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI)
 * # ————Univers————
