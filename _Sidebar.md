@@ -4,24 +4,10 @@
 
 # ———Art———— 
 * ## [***Player Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets)
-   * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Déplacement)
-   * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Saut)
-   * ### [Saut Mural](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Wall-Grab)
-   * ### [Langue](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Langue)
 * ## [***Mob Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/3.-Mob-Assets)
-   * ### [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/3.-Mob-Assets#Mouche)
-   * ### [Moustique](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/3.-Mob-Assets#Moustique)
 * ## [***UI Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets)
-   * ### [Profil Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#profil-joueur)
-   * ### [Compteur de Score](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#score-joueur)
-   * ### [Jauge d'Étourdissement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#jauge-de-stun)
-   * ### [Minuteur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/4.-UI-Assets#timer)
 * ## [***Environmental Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets)
-   * ### [Herbe](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#herbe)
-   * ### [Terre](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#terre)
-   * ### [Eau](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#eau)
-   * ### [Nénuphar](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#nénuphar)
-   * ### [Fleur De Lotus](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/5.-Environmental-Assets#fleur-de-lotus)
+
 * ## [***Sound Design***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/6.-Sound-Design)
 # ———Gameplay———
 * ## [Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur)
