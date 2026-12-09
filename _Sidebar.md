@@ -31,7 +31,7 @@
    * ### [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche)
    * ### [Moustique](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#moustique)
 * ## [***Gameplay UI***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI)
-   * ### [Profil Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
+   * ### [Profil Joueur](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/10.-Gameplay-UI#profil-joueur)
    * ### [Compteur de Score](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
    * ### [Jauge d’Étourdissement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
 * ## [***Environnement***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement)
