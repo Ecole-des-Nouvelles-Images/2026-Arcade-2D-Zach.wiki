@@ -8,9 +8,9 @@ Welcome to the 2026-Arcade-2D-Zach wiki!
 
 Game Concept de Zach
 
-Équipe travaillant sur le projet :
+# Équipe travaillant sur le projet :
 
-Artistes :
+# Artistes :
 
 Zach
 
@@ -18,7 +18,7 @@ Abigaël
 
 Killian
 
-Développeurs :
+# Développeurs :
 
 Igor
 
