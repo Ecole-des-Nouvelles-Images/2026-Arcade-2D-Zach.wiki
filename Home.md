@@ -10,7 +10,7 @@ Game Concept de Zach
 
 # Équipe travaillant sur le projet :
 
-# Artistes :
+## Artistes :
 
 Zach
 
@@ -18,7 +18,7 @@ Abigaël
 
 Killian
 
-# Développeurs :
+## Développeurs :
 
 Igor
 
