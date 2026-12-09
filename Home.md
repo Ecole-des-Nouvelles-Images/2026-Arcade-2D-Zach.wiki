@@ -16,7 +16,7 @@ Game Concept de **Zach**
 
 **Abigaël**
 
-**Killian**
+**Kilian**
 
 ## Développeurs :
 
