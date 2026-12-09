@@ -1,5 +1,5 @@
 * ## [***Home***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki)
-   * ### [Équipe](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets#Déplacement)
+   * ### [Équipe](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki#%C3%A9quipe-travaillant-sur-le-projet-)
 
 # ———Art———— 
 * ## [***Player Assets***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/2.-Player-Assets)
