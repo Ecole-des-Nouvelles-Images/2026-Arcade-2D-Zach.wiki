@@ -10,7 +10,7 @@ Ainsi que de la [Jauge d'Étourdissement](https://github.com/Ecole-des-Nouvelles
 
 Tentez alors de remplir celle de votre adversaire car une fois pleine, l'adversaire fini étourdi pendant quelque temps, l'empêchant ainsi de réagir !
 
-Profitez en pour avaler un maximum de **Mouches**.
+Profitez en pour avaler un maximum de [Mouches](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche).
 
 
 Et enfin, tentez d'avaler les [Moustiques](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#moustique) apparaissant dans l'arène : il en existe 3 différents, chacun apportant un effet bonus ou malus en fonction de son type, tels que le **Super Saut**, l'**Invincibilité** ou encore le **Ralentissement**.
@@ -26,3 +26,8 @@ Si vous ne parvenez pas à avoir un **score** plus élevé que votre adversaire,
 # **Égalité**
 
 Lorsque vous et votre adversaire avez un **score** égal à la fin de la partie, la phase de **Mort Subite** démarre, une [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche) apparaît alors dans l'arène, le premier à la manger remporte la partie. 
+
+# **Point**
+
+Les points sont un élément clé du jeu car : qui en a le plus l'emporte.
+Pour obtenir un point, il suffit de rentrer un 
