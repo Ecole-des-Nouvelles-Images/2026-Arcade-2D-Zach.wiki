@@ -30,4 +30,4 @@ Lorsque vous et votre adversaire avez un **score** égal à la fin de la partie,
 # **Point**
 
 Les points sont un élément clé du jeu car : qui en a le plus l'emporte.
-Pour obtenir un point, il suffit de rentrer un 
+Pour obtenir un point, il suffit de rentrer en contact une [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche) ou d'utiliser sa [Langue](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#langue) dessus.
