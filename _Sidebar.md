@@ -14,6 +14,7 @@
    * ### [Victoire](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#victoire)
    * ### [Défaite](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#d%C3%A9faite)
    * ### [Égalité](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#%C3%A9galit%C3%A9)
+   * ### [Point](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#point)
 * ## [***Joueur***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur)
    * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
    * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut)
