@@ -31,3 +31,22 @@ Lorsque vous et votre adversaire avez un **score** égal à la fin de la partie,
 
 Les points sont un élément clé du jeu car : qui en a le plus l'emporte.
 Pour obtenir un point, il suffit de rentrer en contact une [Mouche](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/8.-Mobs#mouche) ou d'utiliser sa [Langue](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#langue) dessus.
+
+# **Manche**
+
+Une partie de Frog's Flies se déroule en 3 manches distinctes avec des [Changements de Terrain](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement#changement-de-terrain) entre chaque manche.
+Voici un exemple de déroulement de partie :
+
+-**Début de partie**
+
+-**Manche 1 (durée : 1min)**
+
+-[**Changement de Terrain**](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement#changement-de-terrain)
+
+-**Manche 2 (durée : 1min)**
+
+-[**Changement de Terrain**](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/11.-Environnement#changement-de-terrain)
+
+-**Manche 3 (durée : 1min)**
+
+-**Fin de partie**
