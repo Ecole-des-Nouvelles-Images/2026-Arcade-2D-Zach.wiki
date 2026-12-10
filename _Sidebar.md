@@ -10,6 +10,7 @@
 
 * ## [***Sound Design***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/6.-Sound-Design)
 # ———Gameplay———
+* ## [***Objectif***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Objectif)
 * ## [***Joueur***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur)
    * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
    * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut)
