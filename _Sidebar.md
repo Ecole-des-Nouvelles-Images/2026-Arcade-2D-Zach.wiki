@@ -11,9 +11,9 @@
 * ## [***Sound Design***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/6.-Sound-Design)
 # ———Gameplay———
 * ## [***Game Flow***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow)
-   * ### [Victoire](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
-   * ### [Défaite](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
-   * ### [Égalité](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
+   * ### [Victoire](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#victoire)
+   * ### [Défaite](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#d%C3%A9faite)
+   * ### [Égalité](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/Game-Flow#%C3%A9galit%C3%A9)
 * ## [***Joueur***](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur)
    * ### [Déplacement](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#déplacement)
    * ### [Saut](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Zach/wiki/7.-Joueur#saut)
